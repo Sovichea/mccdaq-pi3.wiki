@@ -10,13 +10,15 @@ It is recommended to set the sampling rate at 100 ms or higher
 
 <b>3. Choose the data acquisition channel</b>
 
-<p style="padding-right: 5px">The data acquisition channels can be chosen in one of two modes: Single Ended or Differential.
+<p style="padding-right: 30px">
+The data acquisition channels can be chosen in one of two modes: Single Ended or Differential.
 
 <u>Single Ended:</u> Choose up to 8 channels to read and display voltage from. These can output up to 10 V.
 
 <u>Differential:</u> Choose up to 4 differential pairs to display the voltage difference between the two channels. Make sure to select the voltage saturation values to the right of the channel pair selection.
 
-Note: The more channels you choose to display, the slower the plotting</p>
+Note: The more channels you choose to display, the slower the plotting
+</p>
 
 <b>4. Start the data acquisition</b>
 
