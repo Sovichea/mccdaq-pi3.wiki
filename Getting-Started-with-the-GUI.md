@@ -2,7 +2,10 @@
 
 Once you have [accessed the Raspberry Pi desktop](https://github.com/Sovichea/mccdaq-pi3/blob/master/README.md), use the following commands to access the GUI via the terminal:
 
-<p align ="center"><img src="https://github.com/Sovichea/mccdaq-pi3/blob/master/images/terminal_open.PNG" width="700"></p>
+```
+cd ~/mccdaq-pi3/daq-gui
+python3 main.py
+```
 
 <b>2. Set the sampling rate</b>
 
